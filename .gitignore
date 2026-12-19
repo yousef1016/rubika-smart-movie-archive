@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Browser & Driver Artifacts (keep binaries & personal sessions out of git)
+chromedriver.exe
+chromedriver
+chrome_profile/
+
+# Generated Runtime Outputs & Personal Logs
+output/
+data/send_log.csv
+send_log.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
